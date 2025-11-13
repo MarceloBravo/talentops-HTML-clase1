@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Mi página personal y portafolio de desarrollado web">
+        <meta name="keywords" content="portafolio personal react node Marcelo Bravo desarrollador fullstack frontend backend">
+        <meta name="author" content="Marcelo Bravo">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="robots" content="index, follow">
+        <meta name="googlebot" content="index, follow">
+        <title>Mi Portafolio - Desarrollador web</title>
+        <link rel="stylesheet" href="./style.css">
+     </head>
+    <body>        
+        <header id="inicio">
+            <h1>Mi página web - Marcelo Bravo</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre-mi">Inicio</a></li>
+                    <li><a href="#sobre-mi">Acerca de</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="https://marcelo-antonio-bravo-castillo.netlify.app/" target="_blank">Mi web</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="sobre-mi">
+                <h2>Sobre mi</h2>
+                <p>
+                    Soy desarrollador con mas de 20 años de experiencia de los cuales los últimos 12 años me he dedicado
+                    al desarrollo web con experiencia tanto en frontend como en backend, trabajando principalmente con 
+                    lenguajes cómo javascript y PHP frameworks como React, Angular, Vue, Node.js y Laravel.
+                </p>
+                <p>
+                    Inicié mis estudios titulandomé cómo <b>Técnico Programador en Computación</b>, en el <i>Instituto Superior de comercio
+                    (ISUCO)</i> de Talca, luego continué mis estudios en el <i>Centro de Formación Técnica San Agustín de Talca</i> desde 
+                    donde me titulé como <b>Técnico de niver superior en computación y Análisis de Sistemas</b>, para luego continúe mis estudios 
+                    en la <i>Universidad Católica del Maule</i> desde la cual me titulé de <b>Ingeniero en Ejecución en computación e Informática</b>.</b>
+                    Uno de mis últimos estudios consistió en un <b>Diplomado en Python Profesional</b> en la <i>Pontificia Universidad Católica de Chile</i>.
+                </p>
+            </section>
+            <section id="proyectos">
+                <h2>Proyectos</h2>
+                <div>
+                    <h3>Backend tienda - Shop-backend</h3>
+                    <div class="proyecto-item-left">
+                        <div>
+                            <img src="./assets/app1.png" alt="app1"/>
+                        </div>
+                        <div>
+                            <p>
+                                Backend para una aplicación de tienda online básica, dockerizada y con un 
+                                flujo de trabajo de Integración Continua usando GitHub Actions 
+                                (test unitarios, test de integración, análisi de código con SonarQube y 
+                                deploy automatico en Railway).
+                            </p>
+                            <p>
+                                El proyecto está desarrollado en Node.js , se encuentra alojado en Railway y 
+                                su base de datos esta ubicada en Hosting gratuito de Neon.tech
+                            <p>
+                                Entre las tecnología utilizadas se encuentran: Node.js, Express, PostgreSQL, 
+                                Sequelize, Docker y Docker Compose, Jest y Supertest.
+                            </p>
+                            <p>
+                                EL endpoint se puede probar en https://shop-backend-production-acc2.up.railway.app/api-docs/
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3>Catálogo de fotos unsplash</h3>
+                    <div class="proyecto-item-rigth">
+                        <div>
+                            <p>
+                                Pequeña aplicación que ofrece un catálogo de fotos online en el cual se pueden 
+                                realizar búsquedas de fotos por tema u otro criterio, se muestra una grilla con 
+                                el resultado de la búsqueda y al seleccionar una foto, se accede a la página de 
+                                detalle de la misma, allí se puede agregar la foto a una colección, eliminar la 
+                                foto de una colección y además crear colecciones para agregar en ella la foto 
+                                seleccionada.
+                            </p>
+                            <p>
+                                La aplicación fue desarrollada en React 18.3.1, se encuentra alojada en 
+                                Netlify y su base de datos de fotografías se obtiene desde Unsplash.com
+                            </p>
+                            <p>
+                                La aplicación se origina como un desafío propuesto en lapágina devchallenges.io . 
+                            </p>
+                        </div>
+                        <div>
+                        <img src="./assets/app2.png" alt="app2"/> 
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3>Catálogo de Películas</h3>
+                    <div class="proyecto-item-left">
+                        <div>
+                            <img src="./assets/app3.png" alt="app3"/>
+                        </div>
+                        <div>
+                            <p>
+                                Pequeña aplicación que ofrece un catálogo de películas online en el cual se 
+                                pueden buscar películas, seleccionar y ver el detalle de la película 
+                                seleccionada, además de acceder a una descripción, Posters, actores y su 
+                                triller.
+                            </p>
+                            <p>
+                                La aplicación fue desarrollada en Vuejs, se encuentra alojada en Github pages 
+                                y se alimenta de la API <b>The Movie DB API</b>
+                            </p>
+                            <p>
+                                Nombre de la aplicación: Cinema_vue
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3>Indicadores económicos</h3>
+                    <div class="proyecto-item-rigth">
+                        <div>
+                            <p>
+                                Pequeña aplicación que muestra los valores de los principales indicadores 
+                                económicos en chile, tales cómo, UF, IPC, Dolar, Bitcoin, entre otros, además 
+                                muestra un detalle de cada indicador, también permite observar su evolución en 
+                                el último mes, su evolución en los últimos 20 años y realizar una proyección de 
+                                su comportamiento esperado para los proximos 10 años.
+                            </p>
+                            <p>
+                                La aplicación fue desarrollada en React 18, se encuentra alojada en Netlify y 
+                                se alimenta de la API Miindicador.cl
+                            </p>
+                            <p>
+                                Nombre de la aplicación: React_exchange
+                            </p>
+                        </div>
+                        <div>
+                            <img src="./assets/app4.png" alt="app4"/>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contacto">
+                <form action="#" method="POST">
+                    <fieldset>
+                        <h2>Contacto</h2>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" required></textarea>  
+                    </fieldset>
+                    <div>
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpiar</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 - Marcelo Bravo: Todos los derechos reservados</p>
+            <p>
+                <a href="https://www.linkedin.com/in/marcelo-bravo-c/" target="_blank">Linkedin</a>
+                <a href="https://marcelo-antonio-bravo-castillo.netlify.app/" target="_blank">Mi web</a>
+            </p>
+        </footer>
+    </body>
+</html>
+    
